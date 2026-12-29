@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="148" viewBox="0 0 840 148" fill="none" role="img" aria-label="notfaryx profile header">
+  <rect x="0.5" y="0.5" width="839" height="147" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="28" y="30" width="4" height="88" rx="2" fill="#2563EB"/>
+
+  <text x="50" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.6" fill="#0F172A">notfaryx</text>
+  <text x="192" y="62" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="500" fill="#1D4ED8">@faryx</text>
+
+  <text x="50" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#334155">Android ROM &amp; Kernel Porting · Reverse Engineering · Systems Tooling</text>
+  <text x="50" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#475569">C / C++ / Go / Linux  ·  Indonesia (UTC+7)</text>
+
+  <line x1="628" y1="30" x2="628" y2="118" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="648" y="53" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#475569">PLATFORMS</text>
+  <text x="648" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">Arch Linux · Android · iOS</text>
+  <text x="648" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#475569">ACTIVE LAB</text>
+  <text x="648" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#334155">SDM660 · MSM8998 · MSM8996</text>
+</svg>
